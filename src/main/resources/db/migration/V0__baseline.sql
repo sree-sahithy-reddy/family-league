@@ -1,0 +1,2 @@
+-- V0: Baseline — schema is managed by Flyway from this point forward.
+-- Tables will be created in subsequent migration files.
